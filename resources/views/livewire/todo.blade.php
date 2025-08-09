@@ -1,3 +1,4 @@
+<center>
 <div class="bg-white rounded-xl shadow-lg p-6 w-full max-w-md">
     <h2 class="text-2xl font-bold text-gray-800 mb-4">Todo List</h2>
 
@@ -38,3 +39,4 @@
         @endif
     </ul>
 </div>
+</center>
